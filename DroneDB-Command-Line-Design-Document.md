@@ -35,7 +35,7 @@ Returns: `A Web URL to view the resulting dataset`
 
 `ddb init`
 
-`ddb init --name myorg/dataset` (store reference to remote)
+`ddb init --tag myorg/dataset` (store reference to remote)
 
 ### 3.2 Add Files to Database
 
@@ -84,6 +84,19 @@ Returns: `A Web URL to view the resulting dataset`
 `ddb set license "CC BY SA"`
 
 (Probably some more)
+
+### 4.7 Set Database Tag
+
+**Purpose:**
+
+Change/set tag of database (which also indicates the remote).
+
+**Syntax:**
+
+`ddb tag myorg/dataset`
+
+`ddb tag mycustomserver[:PORT]/myorg/dataset`
+
 
 ### 5. Authentication with remote
 
