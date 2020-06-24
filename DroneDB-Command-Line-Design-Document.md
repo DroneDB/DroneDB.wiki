@@ -17,11 +17,12 @@ The goal of this document is to describe desired behaviors / functions of the "d
 **Purposes:**
  - Immediately share files and folders with a compatible repository software (to be created).
  - Uploads files in parallel to avoid traffic limit filters, with automatic retries and sha256 checks for integrity.
+ - Asks for login credentials if not logged in (see also 5.1).
 
 ** Syntax:**
 
 `ddb share [FILES|DIRECTORIES] [FLAGS] [orgname/dataset] [--password <pwd>]` (defaults to dronedb.app/orgname/dataset, allow password for private viewing)
-`ddb share [FILES|DIRECTORIES] [FLAGS] [http(s)://mycustomserver/orgname/dataset] [--password <pwd>]` (custom server)
+`ddb share [FILES|DIRECTORIES] [FLAGS] [mycustomserver:PORT/orgname/dataset] [--password <pwd>]` (custom server)
 
 Returns: `A Web URL to view the resulting dataset`
 
@@ -65,7 +66,7 @@ Returns: `A Web URL to view the resulting dataset`
 ** Syntax:**
 
 `ddb pull [orgname/dataset] [FLAGS]`
-`ddb pull [http(s)://mycustomserver/orgname/dataset] [FLAGS]`
+`ddb pull [mycustomserver:PORT/orgname/dataset] [FLAGS]`
 
 ### 4.6 Set Database Info
 
@@ -83,8 +84,11 @@ Returns: `A Web URL to view the resulting dataset`
 
 ** Syntax:**
 
-`ddb 
+`ddb login` (defaults to https://dronedb.app)
+`ddb login mycustomserver:PORT`
 
+### 5.2 Logout
 
+`ddb logout` (logout from all)
 
 
