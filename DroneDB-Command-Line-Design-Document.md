@@ -19,7 +19,7 @@ The goal of this document is to describe desired behaviors / functions of the "d
  - Uploads files in parallel to avoid traffic limit filters, with automatic retries and sha256 checks for integrity.
  - Asks for login credentials if not logged in (see also 5.1).
 
-** Syntax:**
+**Syntax:**
 
 `ddb share [FILES|DIRECTORIES] [FLAGS] [orgname/dataset] [--password <pwd>]` (defaults to dronedb.app/orgname/dataset, allow password for private viewing)
 
@@ -31,7 +31,7 @@ Returns: `A Web URL to view the resulting dataset`
 
 ### 3.1 Create Database
 
-** Syntax:**
+**Syntax:**
 
 `ddb init`
 
@@ -39,25 +39,25 @@ Returns: `A Web URL to view the resulting dataset`
 
 ### 3.2 Add Files to Database
 
-** Syntax:**
+**Syntax:**
 
 `ddb add [FILES|FOLDERS]`
 
 ### 3.3 Remove Files from Database
 
-** Syntax:**
+**Syntax:**
 
 `ddb rm [FILES|FOLDERS]`
 
 ### 3.3 Sync Files between Database / File System
 
-** Syntax:**
+**Syntax:**
 
 `ddb sync`
 
 ### 3.4 Push Database to Remote (similar to share, but with database)
 
-** Syntax:**
+**Syntax:**
 
 `ddb push [orgname/dataset] [FLAGS]`
 
@@ -67,7 +67,7 @@ Returns: `A Web URL to view the resulting dataset`
 
 ### 4.5 Pull Database from Remote
 
-** Syntax:**
+**Syntax:**
 
 `ddb pull [orgname/dataset] [FLAGS]`
 
@@ -75,7 +75,7 @@ Returns: `A Web URL to view the resulting dataset`
 
 ### 4.6 Set Database Info
 
-** Syntax:**
+**Syntax:**
 
 `ddb set author.name "John Doe"`
 
@@ -89,7 +89,7 @@ Returns: `A Web URL to view the resulting dataset`
 
 ### 5.1 Login
 
-** Syntax:**
+**Syntax:**
 
 `ddb login` (defaults to https://dronedb.app)
 
