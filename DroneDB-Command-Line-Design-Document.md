@@ -112,4 +112,26 @@ Change/set tag of database (which also indicates the remote).
 
 `ddb logout` (logout from all)
 
+### 6. Project image footprints
+
+**Purpose:**
+
+Utility function to generate GeoTIFFs from normal JPG aerial images which have:
+ * GPS information
+ * Focal Length / CCD Width
+ * Gimbal Information
+
+**Syntax:**
+
+`ddb geoproj projected.tif IMG_0001.JPG [FLAGS]`
+
+`ddb geoproj directory/ *.JPG [FLAGS]`
+
+### 7. Generate thumbnails
+
+**Syntax:**
+
+`ddb thumbs thumb.png IMG_0001.JPG [--size 20%] [FLAGS]` (20% of original)
+
+`ddb thumbs directory/ *.JPG [--size 200] [FLAGS]` (largest side = 200px)
 
