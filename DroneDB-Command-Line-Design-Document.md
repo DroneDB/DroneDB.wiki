@@ -8,7 +8,7 @@ The goal of this document is to describe desired behaviors / functions of the "d
  - Examine aerial data file(s) and folder(s)
  - Export to various formats such as TEXT,CSV,JSON,GEOJSON (when spatial fields are available)
 
-**Syntax: **
+**Syntax:**
 
 `ddb info [FILES|DIRECTORIES] [FLAGS]`
 
@@ -22,6 +22,7 @@ The goal of this document is to describe desired behaviors / functions of the "d
 ** Syntax:**
 
 `ddb share [FILES|DIRECTORIES] [FLAGS] [orgname/dataset] [--password <pwd>]` (defaults to dronedb.app/orgname/dataset, allow password for private viewing)
+
 `ddb share [FILES|DIRECTORIES] [FLAGS] [mycustomserver:PORT/orgname/dataset] [--password <pwd>]` (custom server)
 
 Returns: `A Web URL to view the resulting dataset`
@@ -33,6 +34,7 @@ Returns: `A Web URL to view the resulting dataset`
 ** Syntax:**
 
 `ddb init`
+
 `ddb init --name myorg/dataset` (store reference to remote)
 
 ### 3.2 Add Files to Database
@@ -58,7 +60,9 @@ Returns: `A Web URL to view the resulting dataset`
 ** Syntax:**
 
 `ddb push [orgname/dataset] [FLAGS]`
+
 `ddb push [http(s)://mycustomserver/orgname/dataset] [FLAGS]`
+
 `ddb push` (should know if a remote is associated with it)
 
 ### 4.5 Pull Database from Remote
@@ -66,6 +70,7 @@ Returns: `A Web URL to view the resulting dataset`
 ** Syntax:**
 
 `ddb pull [orgname/dataset] [FLAGS]`
+
 `ddb pull [mycustomserver:PORT/orgname/dataset] [FLAGS]`
 
 ### 4.6 Set Database Info
@@ -73,7 +78,9 @@ Returns: `A Web URL to view the resulting dataset`
 ** Syntax:**
 
 `ddb set author.name "John Doe"`
+
 `ddb set author.email "john.doe@gmail.com"`
+
 `ddb set license "CC BY SA"`
 
 (Probably some more)
@@ -85,6 +92,7 @@ Returns: `A Web URL to view the resulting dataset`
 ** Syntax:**
 
 `ddb login` (defaults to https://dronedb.app)
+
 `ddb login mycustomserver:PORT`
 
 ### 5.2 Logout
