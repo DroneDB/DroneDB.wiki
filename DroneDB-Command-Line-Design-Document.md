@@ -49,6 +49,8 @@ Returns: `A Web URL to view the resulting dataset`
 
 `ddb rm [FILES|FOLDERS]`
 
+Note that files should never be removed from file system. Only from the database reference.
+
 ### 3.3 Sync Files between Database / File System
 
 **Syntax:**
