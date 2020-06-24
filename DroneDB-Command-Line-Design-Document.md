@@ -1,0 +1,90 @@
+# Description
+
+The goal of this document is to describe desired behaviors / functions of the "ddb" command line utility. This document should guide development efforts.
+
+## 1. Information Display
+
+**Purposes:**
+ - Examine aerial data file(s) and folder(s)
+ - Export to various formats such as TEXT,CSV,JSON,GEOJSON (when spatial fields are available)
+
+**Syntax: **
+
+`ddb info [FILES|DIRECTORIES] [FLAGS]`
+
+## 2. One-command Sharing
+
+**Purposes:**
+ - Immediately share files and folders with a compatible repository software (to be created).
+ - Uploads files in parallel to avoid traffic limit filters, with automatic retries and sha256 checks for integrity.
+
+** Syntax:**
+
+`ddb share [FILES|DIRECTORIES] [FLAGS] [orgname/dataset] [--password <pwd>]` (defaults to dronedb.app/orgname/dataset, allow password for private viewing)
+`ddb share [FILES|DIRECTORIES] [FLAGS] [http(s)://mycustomserver/orgname/dataset] [--password <pwd>]` (custom server)
+
+Returns: `A Web URL to view the resulting dataset`
+
+## 3. Database Operations
+
+### 3.1 Create Database
+
+** Syntax:**
+
+`ddb init`
+`ddb init --name myorg/dataset` (store reference to remote)
+
+### 3.2 Add Files to Database
+
+** Syntax:**
+
+`ddb add [FILES|FOLDERS]`
+
+### 3.3 Remove Files from Database
+
+** Syntax:**
+
+`ddb rm [FILES|FOLDERS]`
+
+### 3.3 Sync Files between Database / File System
+
+** Syntax:**
+
+`ddb sync`
+
+### 3.4 Push Database to Remote (similar to share, but with database)
+
+** Syntax:**
+
+`ddb push [orgname/dataset] [FLAGS]`
+`ddb push [http(s)://mycustomserver/orgname/dataset] [FLAGS]`
+`ddb push` (should know if a remote is associated with it)
+
+### 4.5 Pull Database from Remote
+
+** Syntax:**
+
+`ddb pull [orgname/dataset] [FLAGS]`
+`ddb pull [http(s)://mycustomserver/orgname/dataset] [FLAGS]`
+
+### 4.6 Set Database Info
+
+** Syntax:**
+
+`ddb set author.name "John Doe"`
+`ddb set author.email "john.doe@gmail.com"`
+`ddb set license "CC BY SA"`
+
+(Probably some more)
+
+### 5. Authentication with remote
+
+### 5.1 Login
+
+** Syntax:**
+
+`ddb 
+
+
+
+
