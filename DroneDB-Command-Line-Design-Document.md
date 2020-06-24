@@ -6,7 +6,7 @@ The goal of this document is to describe desired behaviors / functions of the "d
 
 **Purposes:**
  - Examine aerial data file(s) and folder(s)
- - Export to various formats such as TEXT,CSV,JSON,GEOJSON (when spatial fields are available)
+ - Display in various formats such as TEXT,CSV,JSON,GEOJSON (when spatial fields are available).
 
 **Syntax:**
 
